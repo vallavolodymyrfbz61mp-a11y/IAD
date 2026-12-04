@@ -1,0 +1,14 @@
+# дані (джерела — у data/README.md)
+data/*.csv
+data/*.tsv
+data/*.npz
+data/*.zip
+
+# лише ноутбуки в репозиторії
+*.py
+*.pdf
+tools/
+pdf_figures/
+*.log
+__pycache__/
+.ipynb_checkpoints/
